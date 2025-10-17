@@ -1,0 +1,263 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Jardine Global Sdn. Bhd.</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    nav {
+      transition: all 0.3s ease-in-out;
+    }
+  </style>
+</head>
+<body class="font-sans text-gray-800">
+  
+
+  <nav id="navbar" class="bg-[#FAFAF5] flex space-x-6 font-medium text-black shadow">
+    <div class="container mx-auto px-2 py-1 flex justify-between items-center transition-all duration-200">
+      <img id="logo" src="logo.png" alt="Jardine Global" class="w-36 transition-all duration-300">
+
+      <!-- Desktop Menu -->
+      <ul class="hidden md:flex space-x-6">
+        <li><a href="index.html" class="text-black-600 font-semibold">Home</a></li>
+        <li><a href="aboutus.html" class="hover:text-black-600">About Us</a></li>
+        <li><a href="Our service.html" class="hover:text-black-600">Our Services</a></li>
+        <li><a href="blog.html" class="hover:text-black-600">Blog</a></li>
+        <li><a href="contactus.html" class="hover:text-black-600">Contact Us</a></li>
+        <li>
+          <button id="openBooking" class="bg-[#0D3D91] text-white px-3 py-2 rounded-md font-semibold shadow hover:bg-[#0D3D91] transition">
+            Get Started
+          </button>
+        </li>
+      </ul>
+
+      <!-- Mobile Menu Button -->
+      <button id="menuBtn" class="md:hidden text-gray-600 focus:outline-none">☰</button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="md:hidden hidden border-t">
+      <ul class="px-6 py-4 space-y-3">
+        <li><a href="index.html" class="block">Home</a></li>
+        <li><a href="about.html" class="block">About Us</a></li>
+        <li><a href="Our service.html" class="block">Our Services</a></li>
+        <li><a href="blog.html" class="block">Blog</a></li>
+        <li><a href="contactus.html" class="block">Contact Us</a></li>
+        <li>
+          <button id="openBookingMobile" class="bg-[#0D3D91] text-white px-4 py-2 rounded-md font-semibold shadow hover:bg-[#0D3D91] transition">
+            Get Started
+          </button>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Our Story -->
+  <section class="py-12 bg-[#FAFAF5]">
+  <div class="container mx-auto px-6 max-w-6xl grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+    <div>
+      <h2 class="text-3xl font-bold mb-4 text-gray-800">Our Story</h2>
+      <p class="text-lg leading-relaxed text-gray-700">
+        Founded to bridge the gap between business goals and technology capabilities, 
+        Jardine Global Sdn. Bhd. delivers reliable and innovative cloud solutions that 
+        empower companies to scale and adapt without limits.
+      </p>
+    </div>
+    <div>
+      <img src="our story.jpg" alt="Team working on cloud solutions" class="rounded-3xl shadow-lg w-full h-80 object-cover">
+    </div>
+  </div>
+</section>
+
+
+  <!-- Our Mission -->
+  <section class="py-12 bg-[#FAFAF5]">
+    <div class="container mx-auto px-6 max-w-6xl grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h2 class="text-3xl font-bold mb-4 text-black-600">Our Mission</h2>
+        <p class="text-lg leading-relaxed">
+          Our mission is to simplify cloud adoption and deliver future-proof solutions that empower businesses to achieve greater efficiency, strengthen security, and unlock sustainable growth. By combining innovation with expertise, we help organizations seamlessly adapt to evolving technologies and stay ahead in a competitive digital landscape.
+        </p>
+      </div>
+      <div>
+        <img src="cloud.jpg" alt="Cloud technology illustration" class="rounded-2xl shadow-lg w-full h-80 object-cover">
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Values -->
+  <section class="py-16 bg-[#FAFAF5]">
+    <div class="container mx-auto px-6 max-w-6xl">
+      <h2 class="text-3xl font-bold mb-6 text-black-600">Our Values</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-lg">
+        <div class="bg-gray-50 p-6 rounded-xl shadow hover:shadow-lg hover:scale-105 transition">
+          <h3 class="font-semibold text-black-600 mb-2">Innovation</h3>
+          <p>Driving progress through creative solutions.</p>
+        </div>
+        <div class="bg-gray-50 p-6 rounded-xl shadow hover:shadow-lg hover:scale-105 transition">
+          <h3 class="font-semibold text-black-600 mb-2">Security</h3>
+          <p>Protecting businesses with robust, trusted systems.</p>
+        </div>
+        <div class="bg-gray-50 p-6 rounded-xl shadow hover:shadow-lg hover:scale-105 transition">
+          <h3 class="font-semibold text-black-600 mb-2">Scalability</h3>
+          <p>Building solutions that grow with your business.</p>
+        </div>
+        <div class="bg-gray-50 p-6 rounded-xl shadow hover:shadow-lg hover:scale-105 transition">
+          <h3 class="font-semibold text-black-600 mb-2">Client Success</h3>
+          <p>Empowering our clients to achieve their goals.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action + Appointment Form -->
+  <section class="py-20 bg-[#FCFCED] text-black-600">
+    <div class="container mx-auto px-6 max-w-6xl grid md:grid-cols-2 gap-12 items-center">
+      <!-- Left Column -->
+      <div>
+        <h2 class="text-3xl font-bold mb-4">Get started with Jardine Today</h2>
+        <p class="text-lg text-black-600">
+          Take the first step towards secure, scalable, and future-ready cloud solutions. 
+          Our experts are here to guide your business transformation journey.
+        </p>
+      </div>
+      <!-- Right Column (Form) -->
+      <div class="bg-white text-gray-800 p-8 rounded-2xl shadow-lg">
+        <h3 class="text-xl font-semibold mb-6 text-black-600">Book an Appointment</h3>
+        <form class="space-y-4">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-sm font-medium mb-1">First Name</label>
+              <input type="text" class="w-full border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500" placeholder="Enter first name">
+            </div>
+            <div>
+              <label class="block text-sm font-medium mb-1">Last Name</label>
+              <input type="text" class="w-full border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500" placeholder="Enter last name">
+            </div>
+          </div>
+          <div>
+            <label class="block text-sm font-medium mb-1">Email</label>
+            <input type="email" class="w-full border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500" placeholder="Enter email">
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-sm font-medium mb-1">Company</label>
+              <input type="text" class="w-full border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500" placeholder="Enter company name">
+            </div>
+            <div>
+              <label class="block text-sm font-medium mb-1">Position</label>
+              <input type="text" class="w-full border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500" placeholder="Enter position">
+            </div>
+          </div>
+          <button type="submit" class="w-full bg-[#1a4184] text-white py-2 rounded-lg font-semibold hover:bg-[#1a4184] transition">
+            Submit
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-black text-white">
+    <div class="container mx-auto px-6 py-12 grid md:grid-cols-[auto,1fr,1fr,1fr] gap-12 items-start">
+  <!-- Logo -->
+  <div class="justify-self-start self-start">
+    <img src="logo.png" alt="Jardine Global Logo" class="w-56 mb-5">
+  </div>
+      <!-- Menu -->
+      <div>
+        <h3 class="font-semibold mb-3">Menu</h3>
+        <ul class="space-y-2">
+          <li><a href="index.html" class="hover:text-white">Home</a></li>
+        <li><a href="aboutus.html" class="hover:text-white">About Us</a></li>
+        <li><a href="Our service.html" class="hover:text-white">Our Services</a></li>
+        <li><a href="contactus.html" class="hover:text-white">Contact Us</a></li>
+        <li><a href="blog.html" class="hover:text-white">Blog</a></li>
+        </ul>
+      </div>
+      <!-- Contact Info -->
+      <div>
+        <h3 class="font-semibold mb-3">Contact Us</h3>
+        <p><a href="mailto:info@jardineglobal.org" class="hover:text-indigo-400">Info@jardineglobal.org</a></p>
+        <p>Tel: 03-27247889</p>
+        <p>Unit 759, Level 6 & 7, Residensi</p>
+        <p>Tribeca, No. 215, Jalan Imbi</p>
+        <p>55100 Kuala Lumpur, Malaysia</p>
+      </div>
+      <!-- Get Started -->
+      <div class="flex justify-center md:justify-end">
+      <button id="openBookingFooter" 
+         class="bg-[#0D3D91] text-white px-6 py-3 rounded-md font-semibold shadow hover:bg-[#0D3D91] transition">
+        Get Started
+      </button>
+    </div>
+
+  </div>
+    <!-- Bottom Strip -->
+    <div class="border-t border-gray-700 mt-8 py-6 px-6 text-sm container mx-auto flex flex-col md:flex-row justify-between items-center">
+      <p class="text-center md:text-left">
+        © 2025 JARDINE GLOBAL SDN. BHD. (202501034748 (1636158-K))<br>
+        All Rights Reserved <br>
+        All Trademarks Are The Property of Their Respective Owner.
+      </p>
+      <div class="flex space-x-6 mt-4 md:mt-0">
+        <a href="#" class="hover:text-indigo-400 underline">Privacy Policy</a>
+        <a href="#" class="hover:text-indigo-400 underline">Terms & Conditions</a>
+        <a href="#top" class="hover:text-indigo-400 underline">Go Up</a>
+      </div>
+    </div>
+  </footer>
+  <!-- Booking Modal -->
+<div id="bookingModal" class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-50">
+  <div class="bg-white p-8 rounded-2xl shadow-xl max-w-md w-full">
+    <h2 class="text-2xl font-bold mb-4 text-black-700">Book an Appointment</h2>
+    <form>
+      <div class="grid grid-cols-2 gap-4">
+        <div>
+          <label class="block mb-1 font-semibold">First Name</label>
+          <input type="text" class="w-full border px-3 py-2 rounded mb-4" required>
+        </div>
+        <div>
+          <label class="block mb-1 font-semibold">Last Name</label>
+          <input type="text" class="w-full border px-3 py-2 rounded mb-4" required>
+        </div>
+      </div>
+
+      <label class="block mb-1 font-semibold">Email</label>
+      <input type="email" class="w-full border px-3 py-2 rounded mb-4" required>
+
+      <label class="block mb-1 font-semibold">Message</label>
+      <textarea class="w-full border px-3 py-2 rounded mb-4" rows="4" required></textarea>
+
+      
+
+      <button type="submit" class="w-full bg-[#0D3D91] text-white py-2 rounded hover:bg-[#0D3D91]">
+        Submit
+      </button>
+    </form>
+    <button id="closeBooking" class="mt-4 text-gray-600 hover:text-gray-900 w-full">Cancel</button>
+  </div>
+</div>
+
+<script>
+  // Mobile menu toggle
+  const menuBtn = document.getElementById('menuBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  if (menuBtn) menuBtn.onclick = () => mobileMenu.classList.toggle('hidden');
+
+  // Booking Modal
+  const bookingModal = document.getElementById('bookingModal');
+  const openBookingBtns = [
+    document.getElementById('openBooking'),
+    document.getElementById('openBookingMobile'),
+    document.getElementById('openBookingFooter')
+  ];
+  const closeBooking = document.getElementById('closeBooking');
+
+  openBookingBtns.forEach(btn => {
+    if (btn) btn.onclick = () => bookingModal.classList.remove('hidden');
+  });
+  if (closeBooking) closeBooking.onclick = () => bookingModal.classList.add('hidden');
+</script>
+</body>
+</html>

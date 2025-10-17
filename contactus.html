@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Jardine Global Sdn. Bhd.</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-sans text-gray-800">
+  <!-- NAVBAR -->
+  <nav class="bg-[#FAFAF5] flex space-x-6 font-medium text-black shadow">
+    <div class="container mx-auto px-6 py2 flex justify-between items-center">
+
+      <!-- Logo -->
+      <img src="logo.png" alt="Jardine Global" class="w-40">
+
+      <!-- Main Menu -->
+      <ul class="hidden md:flex space-x-6">
+        <li><a href="index.html" class="text-black-600 font-semibold">Home</a></li>
+        <li><a href="aboutus.html" class="hover:text-black-600">About Us</a></li>
+        <li><a href="Our service.html" class="hover:text-black-600">Our Services</a></li>
+        <li><a href="blog.html" class="hover:text-black-600">Blog</a></li>
+        <li><a href="contactus.html" class="hover:text-black-600">Contact Us</a></li>
+        <li>
+          <button id="openBooking" class="bg-[#0D3D91] text-white px-4 py-2 rounded-md font-semibold shadow hover:bg-[#0D3D91] transition">
+            Get Started
+          </button>
+        </li>
+      </ul>
+
+      <!-- Mobile Menu Button -->
+      <button id="menuBtn" class="md:hidden text-gray-600 focus:outline-none">☰</button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="md:hidden hidden border-t">
+      <ul class="px-6 py-4 space-y-3">
+        <li><a href="index.html" class="block">Home</a></li>
+        <li><a href="about.html" class="block">About Us</a></li>
+        <li><a href="our story.jpg" class="block">Our Services</a></li>
+        <li><a href="blog.html" class="block">Blog</a></li>
+        <li><a href="contactus.html" class="block">Contact Us</a></li>
+        <li>
+          <button id="openBookingMobile" class="bg-blue-700 text-white px-4 py-2 rounded-md font-semibold shadow hover:bg-blue-800 transition">
+            Get Started
+          </button>
+        </li>
+      </ul>
+    </div>
+  </nav>
+<form class="space-y-4">
+  <!-- CONTACT SECTION -->
+<section class="bg-gradient-to-r from-blue-900 to-blue-500 to-blue-300 to-green-600 text-white">
+  <div class="container mx-auto px-6 grid md:grid-cols-2 gap-12">
+    
+    <!-- Contact Form -->
+<div class="p-8">
+  <h2 class="text-3xl font-bold mb-6 text-[#0D3D91]">Get in Touch</h2>
+  <form class="space-y-4">
+    
+    <!-- Name & Company -->
+    <div class="grid grid-cols-2 gap-4">
+      <div>
+        <label class="block font-semibold mb-1">Name *</label>
+        <input type="text" name="name" class="w-full border px-3 py-2 rounded" required>
+      </div>
+      <div>
+        <label class="block font-semibold mb-1">Company</label>
+        <input type="text" name="company" class="w-full border px-3 py-2 rounded">
+      </div>
+    </div>
+
+    <!-- Email & Phone -->
+    <div class="grid grid-cols-2 gap-4">
+      <div>
+        <label class="block font-semibold mb-1">Email *</label>
+        <input type="email" name="email" class="w-full border px-3 py-2 rounded" required>
+      </div>
+      <div>
+        <label class="block font-semibold mb-1">Phone *</label>
+        <input type="tel" name="phone" class="w-full border px-3 py-2 rounded" required>
+      </div>
+    </div>
+
+    <!-- Service Needed -->
+    <div>
+      <label class="block font-semibold mb-1">Service Needed *</label>
+  <select name="service" class="w-full border px-3 py-2 rounded bg-white text-gray-700" required>
+    <option value="">Select a service</option>
+    <option>Consulting</option>
+    <option>Cloud Service</option>
+    <option>Project Management</option>
+    <option>Other</option>
+  </select>
+
+    </div>
+
+    <!-- Message -->
+    <div>
+      <label class="block font-semibold mb-1">Message *</label>
+      <textarea name="message" class="w-full border px-3 py-2 rounded" rows="4" required></textarea>
+    </div>
+
+    <!-- Submit -->
+    <button type="submit" class="w-full bg-[#0D3D91] text-white py-3 rounded-lg font-semibold hover:bg-[#0B3275] transition">
+      Submit
+    </button>
+  </form>
+</div>
+
+    <!-- Contact Info + Map -->
+    <div class="space-y-6">
+      <div>
+        <h3 class="text-2xl font-bold mb-4">Contact Information</h3>
+        <p class="mb-2">📞 Tel: 03-27247889</p>
+        <p class="mb-2">✉️ <a href="mailto:info@jardineglobal.org" class="text-white hover:underline">info@jardineglobal.org</a></p>
+        <p>📍 Unit 759, Level 6 & 7, Residensi Tribeca,<br>No. 215, Jalan Imbi,<br>55100 Kuala Lumpur, Malaysia</p>
+      </div>
+      <div class="rounded-lg overflow-hidden shadow-lg">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3984.021769530375!2d101.7106!3d3.1452!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31cc362a7f9e5f6b%3A0x8c5a18d2c63c6f2!2sTribeca%20Residences!5e0!3m2!1sen!2smy!4v1692848394954!5m2!1sen!2smy" 
+          width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+        </iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer Note -->
+  <div class="text-center mt-12">
+    <p class="text-sm">We’ll get back to you within 1–2 business days.</p>
+  </div>
+</section>
+
+
+  <!-- FOOTER -->
+  <footer class="bg-black text-white">
+    <div class="container mx-auto px-6 py-12 grid md:grid-cols-[auto,1fr,1fr,1fr] gap-12 items-start">
+      <!-- Logo -->
+      <div class="justify-self-start self-start">
+        <img src="logo.png" alt="Jardine Global Logo" class="w-56 mb-5">
+      </div>
+
+      <!-- Menu -->
+      <div>
+        <h3 class="font-semibold mb-3">Menu</h3>
+        <ul class="space-y-2">
+          <li><a href="index.html" class="hover:text-white">Home</a></li>
+        <li><a href="aboutus.html" class="hover:text-white">About Us</a></li>
+        <li><a href="Our service.html" class="hover:text-white">Our Services</a></li>
+        <li><a href="contactus.html" class="hover:text-white">Contact Us</a></li>
+        <li><a href="blog.html" class="hover:text-white">Blog</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div>
+        <h3 class="font-semibold mb-3">Contact Us</h3>
+        <p><a href="mailto:info@jardineglobal.org" class="hover:text-indigo-400">Info@jardineglobal.org</a></p>
+        <p>Tel: 03-27247889</p>
+        <p>Unit 759, Level 6 & 7, Residensi</p>
+        <p>Tribeca, No. 215, Jalan Imbi</p>
+        <p>55100 Kuala Lumpur, Malaysia</p>
+      </div>
+
+      <!-- Get Started -->
+      <div class="flex justify-center md:justify-end">
+        <button id="openBookingFooter" 
+          class="bg-[#0D3D91] text-white px-6 py-3 rounded-md font-semibold shadow hover:bg-[#0D3D91] transition">
+          Get Started
+        </button>
+      </div>
+    </div>
+
+    <!-- Bottom Strip -->
+    <div class="border-t border-gray-700 mt-8 py-6 px-6 text-sm container mx-auto flex flex-col md:flex-row justify-between items-center">
+      <p class="text-center md:text-left">
+        © 2025 JARDINE GLOBAL SDN. BHD. (202501034748 (1636158-K))<br>
+        All Rights Reserved <br>
+        All Trademarks Are The Property of Their Respective Owner.
+      </p>
+
+      <div class="flex space-x-6 mt-4 md:mt-0">
+        <a href="#" class="hover:text-indigo-400 underline">Privacy Policy</a>
+        <a href="#" class="hover:text-indigo-400 underline">Terms & Conditions</a>
+        <a href="#" class="hover:text-indigo-400 underline">Go Up</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BOOKING MODAL -->
+  <div id="bookingModal" class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-50">
+    <div class="bg-white p-8 rounded-2xl shadow-xl max-w-md w-full">
+      <h2 class="text-2xl font-bold mb-4 text-black-600">Book an Appointment</h2>
+      <form>
+        <div class="grid grid-cols-2 gap-4">
+          <div>
+            <label class="block mb-1 font-semibold">First Name</label>
+            <input type="text" class="w-full border px-3 py-2 rounded mb-4" required>
+          </div>
+          <div>
+            <label class="block mb-1 font-semibold">Last Name</label>
+            <input type="text" class="w-full border px-3 py-2 rounded mb-4" required>
+          </div>
+        </div>
+
+        <label class="block mb-1 font-semibold">Email</label>
+        <input type="email" class="w-full border px-3 py-2 rounded mb-4" required>
+
+        <label class="block mb-1 font-semibold">Message</label>
+        <textarea class="w-full border px-3 py-2 rounded mb-4" rows="4" required></textarea>
+
+        <button type="submit" class="w-full bg-[#0D3D91] text-white py-2 rounded hover:bg-[#0D3D91]">
+          Submit
+        </button>
+      </form>
+      <button id="closeBooking" class="mt-4 text-gray-600 hover:text-gray-900 w-full">Cancel</button>
+    </div>
+  </div>
+
+  <!-- SCRIPT -->
+  <script>
+    // Mobile menu toggle
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (menuBtn) menuBtn.onclick = () => mobileMenu.classList.toggle('hidden');
+
+    // Booking Modal
+    const bookingModal = document.getElementById('bookingModal');
+    const openBookingBtns = [
+      document.getElementById('openBooking'),
+      document.getElementById('openBookingMobile'),
+      document.getElementById('openBookingFooter')
+    ];
+    const closeBooking = document.getElementById('closeBooking');
+
+    openBookingBtns.forEach(btn => {
+      if (btn) btn.onclick = () => bookingModal.classList.remove('hidden');
+    });
+    if (closeBooking) closeBooking.onclick = () => bookingModal.classList.add('hidden');
+  </script>
+</body>
+</html>
